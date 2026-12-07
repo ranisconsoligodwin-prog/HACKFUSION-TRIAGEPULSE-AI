@@ -1,17 +1,14 @@
 # Emergency Triage Project
 
-This is a student project developed as part of HACKFUSION. It explores a simple interface for recording emergency patient details and viewing cases by priority.
+This is an in-progress student project idea from HACKFUSION. The aim is to explore a simple interface for recording emergency patient details and viewing cases by priority.
 
-## Tech used
+## Current status
+The repository currently contains project configuration files. The application source files still need to be added, so the project is not ready to run yet.
+
+## Planned tools
 - React
 - TypeScript
 - Vite
 - Tailwind CSS
 
-## Run locally
-1. Install Node.js.
-2. Run `npm install`.
-3. Run `npm run dev`.
-4. Open the local URL shown in the terminal.
-
-This is a prototype for learning and demonstration only. It has not been tested or approved for real clinical use. Any triage decision must be made by qualified medical professionals.
+This is a learning prototype only, not a medical product. It must not be used to make real clinical or emergency decisions.
